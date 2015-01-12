@@ -1,5 +1,5 @@
 ##INDICE
-
+[Diferencias](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#1--diferencias-entre-ip-p%C3%BAblica-e-ip-privada)
 Diferencias entre IP Pública y Privada
 
 [¿Qué es el FQDN?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#2--que-es-el-fqdn)
