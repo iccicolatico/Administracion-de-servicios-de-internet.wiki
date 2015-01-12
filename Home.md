@@ -6,6 +6,8 @@
 
 [¿Qué es un servidor?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#3--qu%C3%A9-es-un-servidor)
 
+
+
 ### 1.- Diferencias entre I.P. Pública e I.P. Privada
 
 ####IP Pública
@@ -26,7 +28,7 @@ Las IP privadas están en cierto modo aisladas de las públicas.
 Nombre de un servidor en una red que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo. Por ejemplo, dada la computadora llamada «serv1» y el nombre de dominio «bar.com», el FQDN será «serv1.bar.com», a su vez un "FQDN" asociado a "serv1" podría ser «post.serv1.bar.com».
 
 
-###3.- ¿Qué es un servidor?
+###3.- ¿Que es un servidor?
 
 Un servidor es una aplicación en ejecución (software) capaz de atender las peticiones de un cliente y devolverle una respuesta en concordancia. Los servidores se pueden ejecutar en cualquier tipo de computadora, incluso en computadoras dedicadas a las cuales se les conoce individualmente como "el servidor". En la mayoría de los casos una misma computadora puede proveer múltiples servicios y tener varios servidores en funcionamiento. La ventaja de montar un servidor en computadoras dedicadas es la seguridad. Por esta razón la mayoría de los servidores son procesos daemon diseñados de forma que puedan funcionar en computadoras de propósito específico.
 
