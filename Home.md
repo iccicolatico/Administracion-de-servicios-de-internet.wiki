@@ -1,4 +1,4 @@
-INDICE
+##INDICE
 
 [Diferencias entre I.P. Pública e I.P. Privada](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#ip-p%C3%BAblica)
 
