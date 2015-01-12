@@ -1,6 +1,6 @@
 ##INDICE
 
-[Diferencias entre I.P. Pública e I.P. Privada](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#ip-p%C3%BAblica)
+[Diferencias entre I.P. Pública e I.P. Privada](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#ip-publica)
 
 [¿Qué es el FQDN?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#2--que-es-el-fqdn)
 
@@ -10,7 +10,7 @@
 
 ### 1.- Diferencias entre I.P. Pública e I.P. Privada
 
-####IP Pública
+####IP Publica
 
 Es la que tiene asignada cualquier equipo o dispositivo conectado de forma directa a Internet. Algunos ejemplos son: los servidores que alojan sitios web como Google, los router o modems que dan a acceso a Internet, otros elementos de hardware que forman parte de su infraestructura, etc.
 
