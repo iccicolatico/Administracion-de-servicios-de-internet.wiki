@@ -4,7 +4,7 @@
 
 [¿Qué es el FQDN?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#2--que-es-el-fqdn)
 
-[¿Qué es un servidor?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#3--qu%C3%A9-es-un-servidor)
+[¿Qué es un servidor?](https://github.com/iccicolatico/Administracion-de-servicios-de-internet/wiki#3--que-es-un-servidor)
 
 
 
