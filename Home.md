@@ -1,4 +1,8 @@
-## Ejercicios
+
+Diferencias entre I.P. Pública e I.P. Privada
+¿Que es el FQDN?
+¿Qué es un cliente?
+
 ### 1.- Diferencias entre I.P. Pública e I.P. Privada
 
 ####IP Pública
@@ -14,7 +18,7 @@ Se utiliza para identificar equipos o dispositivos dentro de una red doméstica 
 Las IP privadas están en cierto modo aisladas de las públicas. 
 
 
-###2.- Que es el FQDN
+###2.- ¿Que es el FQDN?
 
 Nombre de un servidor en una red que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo. Por ejemplo, dada la computadora llamada «serv1» y el nombre de dominio «bar.com», el FQDN será «serv1.bar.com», a su vez un "FQDN" asociado a "serv1" podría ser «post.serv1.bar.com».
 
