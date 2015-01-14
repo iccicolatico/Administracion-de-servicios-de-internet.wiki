@@ -55,8 +55,7 @@ Desde el surgimiento de internet se han publicado sitios web gracias al lenguaje
 ![](http://grabilla.com/0510e-e8db0712-3da2-4ba2-a197-21221d472aa3.html)
 
 
-<b>Ventajas<b>:
-
+**Ventajas:**
 Sencillo que permite describir hipertexto.
 Texto presentado de forma estructurada y agradable.
 No necesita de grandes conocimientos cuando se cuenta con un editor de páginas web o WYSIWYG.
@@ -64,40 +63,41 @@ Archivos pequeños.
 Despliegue rápido.
 Lenguaje de fácil aprendizaje.
 Lo admiten todos los exploradores.
-Desventajas:
 
+**Desventajas:**
 Lenguaje estático.
 La interpretación de cada navegador puede ser diferente.
 Guarda muchas etiquetas que pueden convertirse en “basura” y dificultan la corrección.
 El diseño es más lento.
 Las etiquetas son muy limitadas.
-Lenguaje Javascript
+
+###Lenguaje Javascript
 
 Este es un lenguaje interpretado, no requiere compilación. Fue creado por Brendan Eich en la empresa Netscape Communications. Utilizado principalmente en páginas web. Es similar a Java, aunque no es un lenguaje orientado a objetos, el mismo no dispone de herencias. La mayoría de los navegadores en sus últimas versiones interpretan código Javascript.
 
 El código Javascript puede ser integrado dentro de nuestras páginas web. Para evitar incompatibilidades el World Wide Web Consortium (W3C) diseño un estándar denominado DOM (en inglés Document Object Model, en su traducción al español Modelo de Objetos del Documento).
 
-Sintaxis:
-
+**Sintaxis:**
 <script type="text/javascript"> ... </script>
-Ventajas:
 
+**Ventajas:**
 Lenguaje de scripting seguro y fiable.
 Los script tienen capacidades limitadas, por razones de seguridad.
 El código Javascript se ejecuta en el cliente.
-Desventajas:
 
+**Desventajas:**
 Código visible por cualquier usuario.
 El código debe descargarse completamente.
 Puede poner en riesgo la seguridad del sitio, con el actual problema llamado XSS (significa en inglés Cross Site Scripting renombrado a XSS por su similitud con las hojas de estilo CSS).
-Lenguaje PHP
+
+
+###Lenguaje PHP
 
 Es un lenguaje de programación utilizado para la creación de sitio web. PHP es un acrónimo recursivo que significa “PHP Hypertext Pre-processor”, (inicialmente se llamó Personal Home Page). Surgió en 1995, desarrollado por PHP Group.
 
 PHP es un lenguaje de script interpretado en el lado del servidor utilizado para la generación de páginas web dinámicas, embebidas en páginas HTML y ejecutadas en el servidor. PHP no necesita ser compilado para ejecutarse. Para su funcionamiento necesita tener instalado Apache o IIS con las librerías de PHP. La mayor parte de su sintaxis ha sido tomada de C, Java y Perl con algunas características específicas. Los archivos cuentan con la extensión (php).
 
-Sintaxis:
-
+**Sintaxis:**
 La sintaxis utilizada para incorporar código PHP es la siguiente:
 <? 
 $mensaje = “Hola”; 
@@ -109,8 +109,8 @@ También puede usarse:
 $mensaje = “Hola”; 
 echo $mensaje;
 ?>
-Ventajas:
 
+**Ventajas:**
 Muy fácil de aprender.
 Se caracteriza por ser un lenguaje muy rápido.
 Soporta en cierta medida la orientación a objeto. Clases y herencia.
@@ -121,50 +121,53 @@ Posee documentación en su página oficial la cual incluye descripción y ejempl
 Es libre, por lo que se presenta como una alternativa de fácil acceso para todos.
 Incluye gran cantidad de funciones.
 No requiere definición de tipos de variables ni manejo detallado del bajo nivel.
-Desventajas:
 
+**Desventajas:**
 Se necesita instalar un servidor web.
 Todo el trabajo lo realiza el servidor y no delega al cliente. Por tanto puede ser más ineficiente a medida que las solicitudes aumenten de número.
 La legibilidad del código puede verse afectada al mezclar sentencias HTML y PHP.
 La programación orientada a objetos es aún muy deficiente para aplicaciones grandes.
 Dificulta la modularización.
 Dificulta la organización por capas de la aplicación.
-Seguridad:
 
+**Seguridad:**
 PHP es un poderoso lenguaje e intérprete, ya sea incluido como parte de un servidor web en forma de módulo o ejecutado como un binario CGI separado, es capaz de acceder a archivos, ejecutar comandos y abrir conexiones de red en el servidor. Estas propiedades hacen que cualquier cosa que sea ejecutada en un servidor web sea insegura por naturaleza.
 
 PHP está diseñado específicamente para ser un lenguaje más seguro para escribir programas CGI que Perl o C, y con la selección correcta de opciones de configuración en tiempos de compilación y ejecución, y siguiendo algunas prácticas correctas de programación.
 
-Lenguaje ASP
+
+###Lenguaje ASP
 
 Es una tecnología del lado de servidor desarrollada por Microsoft para el desarrollo de sitio web dinámicos. ASP significa en inglés (Active Server Pages), fue liberado por Microsoft en 1996. Las páginas web desarrolladas bajo este lenguaje es necesario tener instalado Internet Information Server (IIS).
 
 ASP no necesita ser compilado para ejecutarse. Existen varios lenguajes que se pueden utilizar para crear páginas ASP. El más utilizado es VBScript, nativo de Microsoft. ASP se puede hacer también en Perl and Jscript (no JavaScript). El código ASP puede ser insertado junto con el código HTML. Los archivos cuentan con la extensión (asp).
 
-Sintaxis:
+**Sintaxis:**
 
 <%  %>
-Ventajas:
 
+**Ventajas:**
 Usa Visual Basic Script, siendo fácil para los usuarios.
 Comunicación óptima con SQL Server.
 Soporta el lenguaje JScript (Javascript de Microsoft).
-Desventajas:
 
+**Desventajas:**
 Código desorganizado.
 Se necesita escribir mucho código para realizar funciones sencillas.
 Tecnología propietaria.
 Hospedaje de sitios web costosos.
-Lenguaje ASP.NET
+
+
+###Lenguaje ASP.NET
 
 Este es un lenguaje comercializado por Microsoft, y usado por programadores para desarrollar entre otras funciones, sitios web. ASP.NET es el sucesor de la tecnología ASP, fue lanzada al mercado mediante una estrategia de mercado denominada .NET.
 
 El ASP.NET fue desarrollado para resolver las limitantes que brindaba tu antecesor ASP. Creado para desarrollar web sencillas o grandes aplicaciones. Para el desarrollo de ASP.NET se puede utilizar C#, VB.NET o J#. Los archivos cuentan con la extensión (aspx). Para su funcionamiento de las páginas se necesita tener instalado IIS con el Framework .Net. Microsft Windows 2003 incluye este framework, solo se necesitará instalarlo en versiones anteriores.
 
-Sintaxis:
+**Sintaxis:**
 
-Ventajas:
 
+****Ventajas:****
 Completamente orientado a objetos.
 Controles de usuario y personalizados.
 División entre la capa de aplicación o diseño y el código.
@@ -172,16 +175,18 @@ Facilita el mantenimiento de grandes aplicaciones.
 Incremento de velocidad de respuesta del servidor.
 Mayor velocidad.
 Mayor seguridad.
-Desventajas:
 
+**Desventajas:**
 Mayor consumo de recursos.
-Lenguaje JSP
+
+
+###Lenguaje JSP
 
 Es un lenguaje para la creación de sitios web dinámicos, acrónimo de Java Server Pages. Está orientado a desarrollar páginas web en Java. JSP es un lenguaje multiplataforma. Creado para ejecutarse del lado del servidor.
 
 JSP fue desarrollado por Sun Microsystems. Comparte ventajas similares a las de ASP.NET, desarrollado para la creación de aplicaciones web potentes. Posee un motor de páginas basado en los servlets de Java. Para su funcionamiento se necesita tener instalado un servidor Tomcat.
 
-Sintaxis:
+**Sintaxis:**
 
 <%= new java.util.Date() %>
 Características:
@@ -198,8 +203,8 @@ Los elementos que pueden ser insertados en las páginas JSP son los siguientes:
 Código: se puede incrustar código “Java”.
 Directivas: permite controlar parámetros del servlet.
 Acciones: permite alterar el flujo normal de ejecución de una página.
-Ventajas:
 
+**Ventajas:**
 Ejecución rápida del servlets.
 Crear páginas del lado del servidor.
 Multiplataforma.
@@ -207,10 +212,12 @@ Código bien estructurado.
 Integridad con los módulos de Java.
 La parte dinámica está escrita en Java.
 Permite la utilización se servlets.
-Desventajas:
 
+**Desventajas:**
 Complejidad de aprendizaje.
-Lenguaje Python
+
+
+###Lenguaje Python
 
 Es un lenguaje de programación creado en el año 1990 por Guido van Rossum, es el sucesor del lenguaje de programación ABC. Python es comparado habitualmente con Perl. Los usuarios lo consideran como un lenguaje más limpio para programar. Permite la creación de todo tipo de programas incluyendo los sitios web.
 
@@ -220,16 +227,17 @@ Programación orientada a objetos.
 Programación estructurada.
 Programación funcional.
 Programación orientada a aspectos.
-Sintaxis:
 
+**Sintaxis:**
 Ejemplo de una clase en Phyton:
 
 def dibujar_muneco(opcion):
     if opcion == 1:
         C.create_line(580, 150, 580, 320, width=4, fill="blue")
         C.create_oval(510, 150, 560, 200, width=2, fill='PeachPuff')
-Ventajas:
 
+
+**Ventajas:**
 Libre y fuente abierta.
 Lenguaje de propósito general.
 Gran cantidad de funciones y librerías.
@@ -238,27 +246,29 @@ Multiplataforma.
 Licencia de código abierto (Opensource).
 Orientado a Objetos.
 Portable.
-Desventajas:
 
+**Desventajas:**
 Lentitud por ser un lenguaje interpretado.
-Lenguaje Ruby
+
+
+###Lenguaje Ruby
 
 Es un lenguaje interpretado de muy alto nivel y orientado a objetos. Desarrollado en el 1993 por el programador japonés Yukihiro “Matz” Matsumoto. Su sintaxis está inspirada en Phyton, Perl. Es distribuido bajo licencia de software libre (Opensource).
 
 Ruby es un lenguaje dinámico para una programación orientada a objetos rápida y sencilla. Para los que deseen iniciarse en este lenguaje pueden encontrar un tutorial interactivo de ruby. Se encuentra también a disposición de estos usuarios un sitio con informaciones y cursos en español.
 
-Sintaxis:
+**Sintaxis:**
 
 puts "hola"
-Características:
 
+**Características:**
 Existe diferencia entre mayúsculas y minúsculas.
 Múltiples expresiones por líneas, separadas por punto y coma “;”.
 Dispone de manejo de excepciones.
 Ruby puede cargar librerías de extensiones dinámicamente si el (Sistema Operativo) lo permite.
 Portátil.
-Ventajas:
 
+****Ventajas:****
 Permite desarrollar soluciones a bajo Costo.
 Software libre.
 Multiplataforma.
