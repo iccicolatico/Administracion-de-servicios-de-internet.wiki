@@ -234,12 +234,12 @@ Programación orientada a aspectos.
 
 **Sintaxis:**
 Ejemplo de una clase en Phyton:
-
+```phyton
 def dibujar_muneco(opcion):
     if opcion == 1:
         C.create_line(580, 150, 580, 320, width=4, fill="blue")
         C.create_oval(510, 150, 560, 200, width=2, fill='PeachPuff')
-
+```
 
 **Ventajas:**
 Libre y fuente abierta.
