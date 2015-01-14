@@ -100,17 +100,19 @@ PHP es un lenguaje de script interpretado en el lado del servidor utilizado para
 
 **Sintaxis:**
 La sintaxis utilizada para incorporar código PHP es la siguiente:
+```php
 <? 
 $mensaje = “Hola”; 
 echo $mensaje;
 ?>
+```
 También puede usarse:
-
+```php
 <?php 
 $mensaje = “Hola”; 
 echo $mensaje;
 ?>
-
+````
 **Ventajas:**
 Muy fácil de aprender.
 Se caracteriza por ser un lenguaje muy rápido.
@@ -144,9 +146,9 @@ Es una tecnología del lado de servidor desarrollada por Microsoft para el desar
 ASP no necesita ser compilado para ejecutarse. Existen varios lenguajes que se pueden utilizar para crear páginas ASP. El más utilizado es VBScript, nativo de Microsoft. ASP se puede hacer también en Perl and Jscript (no JavaScript). El código ASP puede ser insertado junto con el código HTML. Los archivos cuentan con la extensión (asp).
 
 **Sintaxis:**
-
+```javascript
 <%  %>
-
+```
 **Ventajas:**
 Usa Visual Basic Script, siendo fácil para los usuarios.
 Comunicación óptima con SQL Server.
@@ -188,8 +190,9 @@ Es un lenguaje para la creación de sitios web dinámicos, acrónimo de Java Ser
 JSP fue desarrollado por Sun Microsystems. Comparte ventajas similares a las de ASP.NET, desarrollado para la creación de aplicaciones web potentes. Posee un motor de páginas basado en los servlets de Java. Para su funcionamiento se necesita tener instalado un servidor Tomcat.
 
 **Sintaxis:**
-
+```javascript
 <%= new java.util.Date() %>
+```
 Características:
 
 Código separado de la lógica del programa.
