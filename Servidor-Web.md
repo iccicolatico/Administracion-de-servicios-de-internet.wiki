@@ -51,7 +51,7 @@ MySQL es usado por muchos sitios web grandes y populares, como Wikipedia,2 Googl
 Desde el surgimiento de internet se han publicado sitios web gracias al lenguaje HTML. Es un lenguaje estático para el desarrollo de sitios web (acrónimo en inglés de HyperText Markup Language, en español Lenguaje de Marcas Hipertextuales). Desarrollado por el World Wide Web Consortium (W3C). Los archivos pueden tener las extensiones (htm, html).
 
 **Sintaxis:**
-
+![](http://grabilla.com/0510e-e8db0712-3da2-4ba2-a197-21221d472aa3.html)
 ![](http://grabilla.com/0510e-e8db0712-3da2-4ba2-a197-21221d472aa3.html)
 
 
