@@ -78,8 +78,9 @@ Este es un lenguaje interpretado, no requiere compilación. Fue creado por Brend
 El código Javascript puede ser integrado dentro de nuestras páginas web. Para evitar incompatibilidades el World Wide Web Consortium (W3C) diseño un estándar denominado DOM (en inglés Document Object Model, en su traducción al español Modelo de Objetos del Documento).
 
 **Sintaxis:**
+\\\bash
 <script type="text/javascript"> ... </script>
-
+\\\
 **Ventajas:**
 Lenguaje de scripting seguro y fiable.
 Los script tienen capacidades limitadas, por razones de seguridad.
