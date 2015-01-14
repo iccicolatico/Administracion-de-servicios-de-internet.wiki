@@ -52,20 +52,8 @@ Desde el surgimiento de internet se han publicado sitios web gracias al lenguaje
 
 **Sintaxis:**
 
+![](http://grabilla.com/0510e-e8db0712-3da2-4ba2-a197-21221d472aa3.html)
 
-<html> (Inicio del documento HTML)
-<head>
-( Cabecera )
-</head>
-<body>
-( Cuerpo )
-</body>
-</html>
-
-<b>  </b> Negrita
-<p>  </p> Definir parrafo
-<etiqueta> Apertura de la etiqueta
-</etiqueta> Cierre de la etiqueta
 
 <b>Ventajas<b>:
 
