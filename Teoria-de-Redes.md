@@ -30,10 +30,17 @@ cantidad de hosts = nº de bits no robados^2 - 2
 ```
 
 255.255.255.000000000 // no hay subredes
+
 255.255.255.1-0000000 // 255.255.255.128 // hasta (2-2) subredes de (128-2) usuarios 
+
 255.255.255.11-000000 // 255.255.255.192 // hasta (4-2) subredes de (64-2) usuarios
+
 255.255.255.111-00000 // 255.255.255.224 // hasta (8-2) subredes de (32-2) usuarios
+
 255.255.255.1111-0000 // 255.255.255.240 // hasta (16-2) subredes de (16-2) usuarios
+
 255.255.255.11111-000 // 255.255.255.248 // hasta (32-2) subredes de (8-2) usuarios
+
 255.255.255.111111-00 // 255.255.255.252 // hasta (64-2) subredes de (4-2) usuarios
+
 255.255.255.1111111-0 // 255.255.255.254 // hasta (128-2) subredes de (2-2) usuarios
