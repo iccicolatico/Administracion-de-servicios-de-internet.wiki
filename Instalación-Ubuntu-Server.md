@@ -24,6 +24,9 @@ Iniciamos la máquina virtual que hemos creado y seleccionamos el archivo.iso co
 
 ![](http://grabilla.com/05110-8a5f1624-8727-411f-aeb1-fe890f317f32.png)
 
+
+Seguimos los siguientes pasos en la instalacion guiada
+
 ![](http://grabilla.com/05110-1af0b84b-6b64-40b0-9665-798ce8d423cb.png)
 
 ![](http://grabilla.com/05110-263fc9fc-36f4-430d-9c60-daf577e35505.png)
@@ -63,6 +66,8 @@ Iniciamos la máquina virtual que hemos creado y seleccionamos el archivo.iso co
 ![](http://grabilla.com/05110-1f7882d7-0bc8-4af8-adee-1be463e7bcaf.png)
 
 instalacion apache:
+
+Previamente configuraremos la maquina virtual en modo puente de la siguiente manera y reiniciamos la máquina para que los cambios surjan efecto:
 
 ![](http://grabilla.com/05110-bfbbcf3c-2b65-4ff4-95b5-2fb257ad3347.png)
 
