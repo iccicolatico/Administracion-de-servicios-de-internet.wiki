@@ -1,4 +1,4 @@
-Iniciar el Oracle VM Virtual Box y creamos una maquina virtual nueva y ...next
+![](http://grabilla.com/05110-8f148582-71e6-4799-8931-2b088d21c3a0.png)Iniciar el Oracle VM Virtual Box y creamos una maquina virtual nueva y ...next
 
 ![](http://grabilla.com/05110-2c83ac60-8ecc-488c-ad46-233e62f1625f.png)
 
@@ -54,6 +54,40 @@ Los requisitos minimos requeridos para su instalacion son:
 ![](http://grabilla.com/05110-c4a1cff7-c0ec-4268-91fa-ae78560f674e.png)
 
 ![](http://grabilla.com/05110-4a974115-81a7-47c0-807c-fc2ea91ec141.png)
+
+![](http://grabilla.com/05110-d2d8924d-79eb-4f00-9eb0-bc216e0e9671.png)
+
+![](http://grabilla.com/05110-1f7882d7-0bc8-4af8-adee-1be463e7bcaf.png)
+
+instalacion apache:
+
+![](http://grabilla.com/05110-bfbbcf3c-2b65-4ff4-95b5-2fb257ad3347.png)
+
+![](http://grabilla.com/05110-83601824-9e55-4f3f-adfd-5adbe95ac37c.png)
+
+![](http://grabilla.com/05110-7c6fd5f3-c3fe-4790-adb4-66df909bdd55.png)
+
+![](http://grabilla.com/05110-8710b8cb-f361-4e4f-9bdc-642721bbadd8.png)
+
+![](http://grabilla.com/05110-aab001fb-715f-422f-a2e1-ba6566213b1e.png)
+
+![](http://grabilla.com/05110-7875d095-180b-489c-95c6-65e3d45ce906.png)
+
+![](http://grabilla.com/05110-07eab673-546f-49b7-a633-15ccb30a26c9.png)
+
+![](http://grabilla.com/05110-a6735ca3-e0b3-47c2-aad6-0c79f8af17c9.png)
+
+![](http://grabilla.com/05110-9947b29f-1103-4012-81af-586e92e8f740.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
