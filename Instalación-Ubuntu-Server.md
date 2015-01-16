@@ -59,6 +59,8 @@ Seguimos los siguientes pasos en la instalacion guiada
 
 ![](http://grabilla.com/05110-c4a1cff7-c0ec-4268-91fa-ae78560f674e.png)
 
+en el siguiente menú pulsamos la tecla "Q" para salir
+
 ![](http://grabilla.com/05110-4a974115-81a7-47c0-807c-fc2ea91ec141.png)
 
 ![](http://grabilla.com/05110-d2d8924d-79eb-4f00-9eb0-bc216e0e9671.png)
@@ -67,7 +69,7 @@ Seguimos los siguientes pasos en la instalacion guiada
 
 instalacion apache:
 
-Previamente configuraremos la maquina virtual en modo puente de la siguiente manera y reiniciamos la máquina para que los cambios surjan efecto:
+Previamente configuraremos la maquina virtual en modo "adaptador puente" de la siguiente manera y reiniciamos la máquina para que los cambios surjan efecto:
 
 ![](http://grabilla.com/05110-bfbbcf3c-2b65-4ff4-95b5-2fb257ad3347.png)
 
