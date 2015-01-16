@@ -19,4 +19,36 @@ Los requisitos minimos requeridos para su instalacion son:
 
 ![](http://grabilla.com/05110-b0626fc1-b9ea-4c0a-ab29-191384af6362.png)
 
+![](http://grabilla.com/05110-8a5f1624-8727-411f-aeb1-fe890f317f32.png)
+
+![](http://grabilla.com/05110-1af0b84b-6b64-40b0-9665-798ce8d423cb.png)
+
+![](http://grabilla.com/05110-263fc9fc-36f4-430d-9c60-daf577e35505.png)
+
+![](http://grabilla.com/05110-2ff3dc54-357a-461e-ac2a-e6e2b5f6d17f.png)
+
+![](http://grabilla.com/05110-19f00238-7c0f-4b06-a19a-334bc1158306.png)
+
+![](http://grabilla.com/05110-f2e87bae-b127-4aa0-8ef0-f0ecba0848b3.png)
+
+![](http://grabilla.com/05110-a7888cbd-20ee-4c12-b937-603bba8e5539.png)
+
+![](http://grabilla.com/05110-c7821c31-3012-4601-8ca2-09d4ae465330.png)
+
+![](http://grabilla.com/05110-52526be7-2b7c-4407-8b11-d6015f6e63eb.png)
+
+![](http://grabilla.com/05110-e0766d07-bfe2-4c72-94f1-e9edca63ba17.png)
+
+![](http://grabilla.com/05110-15c76393-1e5b-496c-ab0e-0ebde070bc9c.png)
+
+![](http://grabilla.com/05110-7daf5d8d-29e0-4082-9534-d534366bb408.png)
+
+![](http://grabilla.com/05110-efb73a21-0b2f-4c93-a651-35923f25c0b1.png)
+
+![](http://grabilla.com/05110-3b649ca9-9b82-49b1-b2ee-be69563f7089.png)
+
+![](http://grabilla.com/05110-13a8416e-88d4-45a6-926f-19a424cc379a.png)![](http://grabilla.com/05110-1aa635fa-2635-4c84-9545-d991c8b7a996.png)
+
+
+
  
