@@ -49,6 +49,16 @@ Los requisitos minimos requeridos para su instalacion son:
 
 ![](http://grabilla.com/05110-13a8416e-88d4-45a6-926f-19a424cc379a.png)![](http://grabilla.com/05110-1aa635fa-2635-4c84-9545-d991c8b7a996.png)
 
+![](http://grabilla.com/05110-14fad9d5-f398-4c1b-9509-c6d58d8d4814.png)
+
+![](http://grabilla.com/05110-c4a1cff7-c0ec-4268-91fa-ae78560f674e.png)
+
+![](http://grabilla.com/05110-4a974115-81a7-47c0-807c-fc2ea91ec141.png)
+
+
+
+
+
 
 
  
