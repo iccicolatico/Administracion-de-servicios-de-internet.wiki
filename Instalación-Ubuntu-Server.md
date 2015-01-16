@@ -17,6 +17,9 @@ Los requisitos minimos requeridos para su instalacion son:
 
 ![](http://grabilla.com/05110-e112293a-9e9b-436b-ba9d-42c7d20a0a92.png)
 
+
+Iniciamos la máquina virtual que hemos creado y seleccionamos el archivo.iso con la imagen del SSOO que querramos instalar, en este caso Ubuntu Server 14.04
+
 ![](http://grabilla.com/05110-b0626fc1-b9ea-4c0a-ab29-191384af6362.png)
 
 ![](http://grabilla.com/05110-8a5f1624-8727-411f-aeb1-fe890f317f32.png)
