@@ -1,4 +1,4 @@
-![](http://grabilla.com/05110-8f148582-71e6-4799-8931-2b088d21c3a0.png)Iniciar el Oracle VM Virtual Box y creamos una maquina virtual nueva y ...next
+Iniciar el Oracle VM Virtual Box y creamos una maquina virtual nueva y ...next
 
 ![](http://grabilla.com/05110-2c83ac60-8ecc-488c-ad46-233e62f1625f.png)
 
@@ -64,6 +64,8 @@ en el siguiente menú pulsamos la tecla "Q" para salir
 ![](http://grabilla.com/05110-4a974115-81a7-47c0-807c-fc2ea91ec141.png)
 
 ![](http://grabilla.com/05110-d2d8924d-79eb-4f00-9eb0-bc216e0e9671.png)
+
+![](http://grabilla.com/05110-8f148582-71e6-4799-8931-2b088d21c3a0.png)
 
 ![](http://grabilla.com/05110-1f7882d7-0bc8-4af8-adee-1be463e7bcaf.png)
 
