@@ -17,12 +17,13 @@ $ sudo apt-get update          #super user do para leer las actualizaciones disp
 $ sudo apt-get upgrade         #super user do para instalar las aplicaciones
 $ sudo apt-get install apache2 #super user do para instalar las aplicaciones
 $ ifconfig                     #muestra la configuración de red
+$ iwconfig                     #muestra la configuración wi-fi
 
 ```
 
 al escribir la direccion IP del servidor en un buscador de otro pc conectado a la misma red veré la siguiente ruta, puesto que tengo instalado apache en el servidor:
 
-/var/www/index.html
+/var/www/html/index.html
 
 en este directorio puedo almacenar distintas webs, para acceder a ellas:
 
@@ -31,3 +32,5 @@ http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web
 me mostrara en el navegador:
 
 http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web/index.html 
+
+![](http://grabilla.com/05114-912dcf67-455d-4803-a71c-1476c56bf784.png)
