@@ -26,8 +26,8 @@ al escribir la direccion IP del servidor en un buscador de otro pc conectado a l
 
 en este directorio puedo almacenar distintas webs, para acceder a ellas:
 
-http://direccion ip/nombre de la carpeta de la web
+http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web
 
 me mostrara en el navegador:
 
-http://direccion ip/nombre de la carpeta de la web/index.html 
+http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web/index.html 
