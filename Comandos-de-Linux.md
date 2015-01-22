@@ -37,7 +37,7 @@ http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web/index.html
 ![](http://grabilla.com/05114-912dcf67-455d-4803-a71c-1476c56bf784.png)
 
 
-<h1>Instalación y configuración servidor ftp:</h1>
+<h1>Instalación y configuración servidor ftp: Filezilla</h1>
 
 ```bash
 $ sudo apt-get install vsftp
