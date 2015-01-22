@@ -20,9 +20,11 @@ $ ifconfig                     #muestra la configuración de red
 $ iwconfig                     #muestra la configuración wi-fi
 
 ```
-
-
-al escribir la direccion IP del servidor en un buscador de otro pc conectado a la misma red veré la siguiente ruta, puesto que tengo instalado apache en el servidor:
+<h1>Instalación de servidor Web: Apache2</h1>
+```bash
+$ sudo apt-get install apache2 
+```
+Para comprobar que ha quedado instalado: al escribir la direccion IP del servidor en un buscador de otro pc conectado a la misma red veré la siguiente ruta, puesto que tengo instalado apache en el servidor:
 ```bash
 /var/www/html/index.html
 ```
