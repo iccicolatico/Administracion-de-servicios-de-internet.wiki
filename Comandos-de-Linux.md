@@ -21,6 +21,7 @@ $ iwconfig                     #muestra la configuración wi-fi
 
 ```
 
+
 al escribir la direccion IP del servidor en un buscador de otro pc conectado a la misma red veré la siguiente ruta, puesto que tengo instalado apache en el servidor:
 ```bash
 /var/www/html/index.html
@@ -35,7 +36,9 @@ http://direccion_ip_del_servidor/nombre_de_la_carpeta_de_la_web/index.html
 ```
 ![](http://grabilla.com/05114-912dcf67-455d-4803-a71c-1476c56bf784.png)
 
-Instalación y configuración servidor ftp:
+
+<h1>Instalación y configuración servidor ftp:</h1>
+
 ```bash
 $ sudo apt-get install vsftp
 ```
