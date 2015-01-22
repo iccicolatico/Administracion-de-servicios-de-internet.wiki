@@ -18,6 +18,7 @@ $ sudo apt-get upgrade         #super user do para instalar las aplicaciones
 $ sudo apt-get install apache2 #super user do para instalar las aplicaciones
 $ ifconfig                     #muestra la configuración de red
 $ iwconfig                     #muestra la configuración wi-fi
+Ctrl+Mayus+R y podremos buscar comandos anteriormente introducidos por letras
 
 ```
 <h1>Instalación de servidor Web: Apache2</h1>
@@ -53,3 +54,11 @@ para editarlo:
 $ sudo nano vsftp.conf
 ```
 una vez aquí podemos encontrar una pequeña explicación referente al comando inmediatamente por debajo, comentando o descomentando estos los activaremos o no.
+```bash
+chroot_local_user=NO
+local_enable=YES
+```
+para reiniciar el servicio y aplicar los cambios:
+```bash
+$ sudo service vsftpd restart
+```
