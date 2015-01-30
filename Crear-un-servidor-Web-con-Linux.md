@@ -1,10 +1,4 @@
-<h1>Comandos básicos de Linux</h1>
-```bash
-# PELIGRO permiso recursivo
-$ sudo chmod 777 -R /var/www/html/worpress
-# Copiar de un directorio a otro
-$ sudo cp -r wordpress/ /var/www/html/
-```
+
 <h1>Instalar LAMP</h1>
 ```bash
 $ sudo tasksel
