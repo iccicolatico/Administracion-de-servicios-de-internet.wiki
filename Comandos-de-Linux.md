@@ -57,7 +57,6 @@ Ctrl+Mayus+R y podremos buscar comandos anteriormente introducidos por letras
 
 # Copiar de un directorio a otro
    $ sudo cp -r wordpress/ /var/www/html/
-```
 
 ```
 
