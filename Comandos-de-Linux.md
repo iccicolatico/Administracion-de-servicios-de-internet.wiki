@@ -1,4 +1,4 @@
-****```bash
+```bash
 #cambia el directorio a la raiz del ususario
    $ cd                           
 
