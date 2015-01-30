@@ -3,7 +3,7 @@
    $ cd                           
 
 #sube un nivel
-   $ cd..                         
+   $ cd ..                         
 
 #lista los archivos dentro de la carpeta
    $ ls                           
@@ -15,12 +15,14 @@
    $ pwd                       
 
 #borra el archivo nombre.txt
-   
-$ rm nombre.txt               
-$ nano nombre.txt              #ejecuta un editor de texto
-$ ls m??in*                    #lista todos los archivos que se encuentren en la carpeta y cuya 2a y 3a letra son
-                               #desconocidas las siguen las letras 'in' y despues hay un numero indeterminado y
-                               #desconocido de letras
+   $ rm nombre.txt               
+
+#ejecuta un editor de texto
+   $ nano nombre.txt              
+
+#lista todos los archivos de la carpeta y cuya 2a y 3a letra son desconocidas + 'in'+ nº ind de caracteres
+   $ ls m??in*                 
+
 #crea una carpeta de nombre 'nombre' en el directorio en el que nos encontramos
    $ mk dir nombre                
 
