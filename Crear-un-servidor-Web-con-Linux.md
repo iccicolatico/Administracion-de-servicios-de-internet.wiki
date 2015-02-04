@@ -8,6 +8,7 @@ $ sudo tasksel
 $ sudo apt-get install phpmyadmin
 ```
 Descargar la última versión de phpmyadmin y mover todos los ficheros a /var/www/html/phpMyAdmin
+
 Instalar servicio FTP en ubuntu server
 ```bash
 $ sudo apt-get install vsftpd
