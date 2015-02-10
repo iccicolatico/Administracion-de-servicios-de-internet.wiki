@@ -21,3 +21,18 @@
 <!-- Latest compiled and minified JavaScript -->
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
 ```
+
+<h2>JQuery</h2>
+1.-   Ir al sitio web de Jquery/download/
+2.-   Pinchar sobre el enlace de descarga y decidrle que lo abra en una pestaña nueva. 
+3.-   Copiar todo el texto que aparece. 
+4.-   Crearemos un nuevo archivo en Simpletext al que llamaremos jquery 
+5.-   Pegar el texto seleccionado
+6.-   Guardar en la carpeta /js de nuestro sitio web
+7.-   Incluir en index.html la siguiente linea para lincar el archivo creado:
+
+```bash
+<script src="/js/jquery.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+```
+
