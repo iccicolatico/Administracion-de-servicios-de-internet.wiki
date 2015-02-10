@@ -35,7 +35,7 @@
 
 6.-   Guardar en la carpeta /js de nuestro sitio web
 
-7.-   Incluir en index.html la siguiente linea para lincar el archivo creado:
+7.-   Incluir en index.html justo antes del final de la etiqueta </body> las siguientes lineas para lincar el archivo creado:
 
 ```bash
 <script src="/js/jquery.js"></script>
