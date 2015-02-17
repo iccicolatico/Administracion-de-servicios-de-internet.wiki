@@ -91,3 +91,53 @@ El envío de E-Mails mediante SMTP se lleva a cabo a través del puerto 25.
 Los E-Mails son borrados de la bandeja de entrada(Inbox) tras aproximadamente 90 días. En algunos casos, dependiendo del servidor, se realiza el borrado con unos días de retraso.
 
 Los E-Mails que se han movido a una carpeta propia o que no se encuentran en la bandeja de entrada, siguen guardados y no son borrados.
+
+
+Servidores de correo:
+
+## Microsoft Exchange
+
+Algunas funciones de Outlook requieren el uso de una cuenta de correo de Microsoft Exchange. Exchange es un servidor de comunicación basado en el correo electrónico de colaboración empresarial. Las licencias de Exchange se pueden adquirir en Microsoft y sus distribuidores.
+Normalmente, los usuarios personales no tienen una cuenta de Exchange; en lugar de ello, usan una cuenta de correo electrónico POP3 con un ISP o un servicio de correo electrónico basado en Web, como Windows Live Mail. Si usa una cuenta de correo electrónico POP3, su proveedor de servicios de Internet puede proporcionarle la información específica de la cuenta. Los usuarios sin cuentas de Exchange no pueden usar las funciones de Outlook que requieren Exchange.
+
+Microsoft Exchange es un sistema de correo con características de colaboración
+empresarial, que añade al correo tradicional otras funcionalidades como:
+o Elementos de calendario, contactos, notas o tareas
+o Posibilidad de compartir carpetas, tanto personales como en un espacio común
+(carpetas públicas)
+o Convocatorias de reuniones, con consulta de disponibilidad de asistentes,
+aceptaciones o rechazos, etc.
+o Sincronización con dispositivos móviles como PDAs
+
+## Exim
+Exim (EXperimental Internet Mailer) es un agente de transporte de correo (Mail Transport Agent, usualmente MTA) desarrollado por la Universidad de Cambridge y puede ser utilizado en la mayoría de los sistemas Unix (entre ellos GNU/Linux). Si bien puede compilarse en sistemas operativos Windows, se recomienda que sea utilizado en producción sobre sistemas operativos de la familia Unix.
+
+Se distribuye sin costo bajo la licencia GNU GPL por lo que es, además, software libre.
+
+Tiene una gran flexibilidad en los caminos que pueden seguir los mensajes según su origen y por presentar funcionalidades para control de spam, listas de bloqueo basados en DNS (DNSBL), virus, control de relay, usuarios y dominios virtuales y otros, que se configuran y mantienen en forma más o menos sencilla. El proyecto cuenta con buena documentación, ejemplos y recetas claras de “como hacer” determinadas tareas.
+
+En términos generales se destaca que no existen situaciones para las que Exim sea una opción incorrecta y en muchas situaciones se desempeña como la mejor opción.
+
+## Postfix
+Postfix es un servidor de correo de software libre / código abierto, un programa informático para el enrutamiento y envío de correo electrónico, creado con la intención de que sea una alternativa más rápida, fácil de administrar y segura al ampliamente utilizado Sendmail. Anteriormente conocido como VMailer e IBM Secure Mailer, fue originalmente escrito por Wietse Venema durante su estancia en el Thomas J. Watson Research Center de IBM, y continúa siendo desarrollado activamente. 
+Postfix es el agente de transporte por omisión en diversas distribuciones de Linux y en las últimas versiones del Mac OS X. 
+
+## Qmail
+qmail es un servidor de correo electrónico (SMTP) hecho para Unix. Utiliza el formato maildir para almacenar mensajes (un archivo por mensaje), eliminando varios problemas asociados al manejo del formato mbox. Qmail es distribuido como código fuente (sourcecode), escrito en lenguaje C.
+qmail fue desarrollado por Daniel J. Bernstein entre 1995-98, en la búsqueda de una mejor alternativa a Sendmail, y otros MTAs. Bernstein tenía en mente una arquitectura simple, pues mientras más simple el diseño, más seguro, estable y eficiente sería su operación. El programa ha demostrado ser absolutamente funcional en este sentido, permaneciendo virtualmente inalterado (en su versión 1.03) desde entonces.
+
+El programa está estructurado en módulos que se ejecutan de manera separada, añadiendo por ello un nivel extra de seguridad:
+- qmail-smtpd: Atiende las transacciones SMTP entrantes y pone los mensajes en la cola.
+- qmail-queue: Gestiona la cola, almacenando los mensajes e invocando a qmail-send.
+- qmail-send: Inicia la entrega de mensajes en cola a los destinatarios locales o remotos.
+- qmail-rspawn / qmail-remote: Envían los mensajes salientes a los servidores SMTP donde radican los destinatarios.
+- qmail-lspawn / qmail-local: Distribuye los mensajes entrantes a sus destinatarios locales.
+Aparte de SMTP, qmail también puede utilizar los protocolos QMTP y QMQP.
+Los mensajes recibidos en cada casilla pueden ser filtrados a voluntad por medio de archivos ".qmail". Cada usuario puede tener su propia regla de filtros/reenvios o incluso ejecutar algún programa o script que haga tareas arbitrarias con los mensajes entrantes.
+Además de maildir se puede utilizar el formato mbox si así se desea.
+Las casillas pueden estar asociadas a usuarios reales (de Unix) o virtuales, y también es posible atender simultáneamente varios dominios en un solo servidor.
+Se pueden aplicar parches especiales que permiten aumentan la capacidad del sistema, por ejemplo el aumento de concurrencia (big-concurrency.patch) para enviar hasta un millón de mensajes diarios.
+
+
+Seguridad
+En 1997 el autor ofreció una recompensa de US$500 a quien pudiese comprobar alguna falla de seguridad en el programa. Un grupo independiente de usuarios también ofreció US$1000. Todavía (2005) no se sabe de nadie que haya comprobado alguna. qmail tiene por ello una reputación de ser muy seguro, además de rápido y eficiente.
