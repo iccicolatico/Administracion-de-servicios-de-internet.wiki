@@ -1,11 +1,11 @@
-Modulo 3
+
 1.- Diferencia entre SMTP y POP, POP3, IMAP. Características de cada uno, ventajas y desvantajas, enlaces a páginas o vídeos de interés.
 
-Introducción al correo electrónico
+**## Introducción al correo electrónico**
 
 El correo electrónico es considerado el servicio más utilizado de Internet. Por lo tanto, la serie de protocolos TCP/IP ofrece una gama de protocolos que permiten una fácil administración del enrutamiento del correo electrónico a través de la red. 
 
-El protocolo SMTP
+**## El protocolo SMTP**
 
 El protocolo SMTP (Protocolo simple de transferencia de correo) es el protocolo estándar que permite la transferencia de correo de un servidor a otro mediante una conexión punto a punto. 
 Éste es un protocolo que funciona en línea, encapsulado en una trama TCP/IP. El correo se envía directamente al servidor de correo del destinatario. El protocolo SMTP funciona con comandos de textos enviados al servidor SMTP (al puerto 25 de manera predeterminada). A cada comando enviado por el cliente (validado por la cadena de caracteres ASCII CR/LF, que equivale a presionar la tecla Enter) le sigue una respuesta del servidor SMTP compuesta por un número y un mensaje descriptivo.
