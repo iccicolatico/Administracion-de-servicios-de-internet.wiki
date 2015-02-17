@@ -132,12 +132,40 @@ El programa está estructurado en módulos que se ejecutan de manera separada, a
 - qmail-send: Inicia la entrega de mensajes en cola a los destinatarios locales o remotos.
 - qmail-rspawn / qmail-remote: Envían los mensajes salientes a los servidores SMTP donde radican los destinatarios.
 - qmail-lspawn / qmail-local: Distribuye los mensajes entrantes a sus destinatarios locales.
+
 Aparte de SMTP, qmail también puede utilizar los protocolos QMTP y QMQP.
 Los mensajes recibidos en cada casilla pueden ser filtrados a voluntad por medio de archivos ".qmail". Cada usuario puede tener su propia regla de filtros/reenvios o incluso ejecutar algún programa o script que haga tareas arbitrarias con los mensajes entrantes.
 Además de maildir se puede utilizar el formato mbox si así se desea.
 Las casillas pueden estar asociadas a usuarios reales (de Unix) o virtuales, y también es posible atender simultáneamente varios dominios en un solo servidor.
 Se pueden aplicar parches especiales que permiten aumentan la capacidad del sistema, por ejemplo el aumento de concurrencia (big-concurrency.patch) para enviar hasta un millón de mensajes diarios.
 
-
 Seguridad
 En 1997 el autor ofreció una recompensa de US$500 a quien pudiese comprobar alguna falla de seguridad en el programa. Un grupo independiente de usuarios también ofreció US$1000. Todavía (2005) no se sabe de nadie que haya comprobado alguna. qmail tiene por ello una reputación de ser muy seguro, además de rápido y eficiente.
+
+Webmail
+Un correo web es un cliente de correo electrónico, que provee una interfaz web por la que accede al correo electrónico.
+El webmail permite listar, desplegar y borrar vía un navegador web los correos almacenados en el servidor remoto. Los correos pueden ser consultados posteriormente desde otro computador conectado a la misma red (por ejemplo Internet) y que disponga de un navegador web.
+
+Generalmente también permite la redacción y envío de correos mediante esta modalidad y no está limitado a la lectura de correo electrónico.
+Algunos correo web libres:
+
+RoundCube
+Zimbra
+AfterLogic Webmail Lite
+SquirrelMail
+Horde
+Openwebmail
+BlogMail
+MailEnable
+Alt-N_Technologies
+AtMail
+Ilohamail
+
+Existen empresas privadas que dan servicio de webmail, por ejemplo:
+
+AOL Mail
+Gmail
+GMX Mail
+Outlook.com
+Terra Networks
+Yahoo! Mail
