@@ -33,3 +33,28 @@ Hola C: Hola Meandus: C: ¿Cómo andan tus cosas? C: C: ¡Nos vemos pronto! C: <
 
 smtp.commentcamarche.net closing transmission
 ```
+
+A continuación se brinda un resumen de los principales comandos SMTP: 
+
+![](http://grabilla.com/05211-822829f7-13ad-46c1-8d07-360d1f86ecee.png)
+
+El protocolo POP3
+
+El protocolo POP (Protocolo de oficina de correos), como su nombre lo indica, permite recoger el correo electrónico en un servidor remoto (servidor POP). Es necesario para las personas que no están permanentemente conectadas a Internet, ya que así pueden consultar sus correos electrónicos recibidos sin que ellos estén conectados. 
+
+
+Existen dos versiones principales de este protocolo, POP2 y POP3, a los que se le asignan los puertos 109 y 110 respectivamente, y que funcionan utilizando comandos de texto radicalmente diferentes. 
+
+
+Al igual que con el protocolo SMTP, el protocolo POP (POP2 y POP3) funciona con comandos de texto enviados al servidor POP. Cada uno de estos comandos enviados por el cliente (validados por la cadena CR/LF) está compuesto por una palabra clave, posiblemente acompañada por uno o varios argumentos, y está seguido por una respuesta del servidor POP compuesta por un número y un mensaje descriptivo. 
+
+
+A continuación se brinda un resumen de los principales comandos POP2: 
+
+![](http://grabilla.com/05211-9731abe6-74d1-4c3b-b693-fc062c3afdd4.png)
+
+A continuación se brinda un resumen de los principales comandos POP3: 
+
+![](http://grabilla.com/05211-3bcf3181-6499-451c-932e-39ce29325f5f.png)
+
+Por lo tanto, el protocolo POP3 administra la autenticación utilizando el nombre de usuario y la contraseña. Sin embargo, esto no es seguro, ya que las contraseñas, al igual que los correos electrónicos, circulan por la red como texto sin codificar (de manera no cifrada). En realidad, según RFC 1939, es posible cifrar la contraseña utilizando un algoritmo MD5 y beneficiarse de una autenticación segura. Sin embargo, debido a que este comando es opcional, pocos servidores lo implementan. Además, el protocolo POP3 bloquea las bandejas de entrada durante el acceso, lo que significa que es imposible que dos usuarios accedan de manera simultánea a la misma bandeja de entrada. 
